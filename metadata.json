@@ -1,0 +1,6 @@
+{
+  "name": "Wayang Kertas 3D",
+  "description": "Aplikasi web interaktif 3D berbasis React Three Fiber untuk menggerakkan karakter wayang kertas sambung dengan simulasi fisika gravitasi, drag-and-throw, panduan bentuk, dan mode kalibrasi poros klep besi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
